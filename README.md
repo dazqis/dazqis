@@ -1,1 +1,1 @@
-<img src="https://media.discordapp.net/attachments/1575146784139903026/1580079577953214505/Untitled56_20261208222944.png?ex=6b1a2b47&amp;is=6b18d9c7&amp;hm=46d801d42a83890977c010057d4db73d7ec04c8783a56858de81126f2f967e7c&amp;format=webp&amp;quality=lossless&amp;width=512&amp;height=512" alt="Image"/><img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/c286e388-b37a-48b1-bb56-cc2fb672f4da" />
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/c09b8257-d70d-45c4-9679-ccf96b8cce17" /><img 
